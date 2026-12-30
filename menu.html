@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Menu | Saffron &amp; Sage</title>
+  <meta name="description" content="Explore the full menu at Saffron &amp; Sage — Thai dishes, Arabic &amp; Islamic cuisine, appetisers, beverages and desserts with prices.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23164E3B'/><text x='50' y='70' font-size='60' text-anchor='middle' fill='%23D6A64F'>🍽</text></svg>">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container">
+      <a class="navbar-brand-custom" href="index.html"><span class="brand-logo"><i class="bi bi-egg-fried"></i></span> Saffron &amp; Sage</a>
+      <button class="navbar-toggler navbar-toggler-custom" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><i class="bi bi-list"></i></button>
+      <div class="collapse navbar-collapse navbar-collapse-custom justify-content-end" id="mainNav">
+        <ul class="navbar-nav align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="promotion.html">Promotion</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80');">
+    <div class="container">
+      <h1>Our Menu</h1>
+      <p class="breadcrumb-custom"><a href="index.html">Home</a> / Menu</p>
+    </div>
+  </header>
+
+  <!-- MENU SECTION -->
+  <section>
+    <div class="container">
+      <div class="text-center mb-4" data-aos="fade-up">
+        <span class="section-label">Taste the Difference</span>
+        <h2 class="section-title">Explore Our Dishes</h2>
+        <p class="section-subtitle">Filter by category to find your next favourite.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-buttons" data-aos="fade-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="single">Single Dishes</button>
+        <button class="filter-btn" data-filter="made-to-order">Made to Order</button>
+        <button class="filter-btn" data-filter="thai">Thai</button>
+        <button class="filter-btn" data-filter="arabic">Arabic</button>
+        <button class="filter-btn" data-filter="islamic">Islamic</button>
+        <button class="filter-btn" data-filter="appetiser">Appetisers</button>
+        <button class="filter-btn" data-filter="beverage">Beverages</button>
+        <button class="filter-btn" data-filter="dessert">Desserts</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="row g-4" id="menuGrid">
+
+        <!-- 1 Thai -->
+        <div class="col-md-6 col-lg-4 menu-item" data-category="thai" data-aos="fade-up">
+          <article class="dish-card">
+            <div class="dish-image">
+              <span class="dish-badge">Chef's Pick</span>
+              <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=800&q=80" alt="Signature Pad Thai" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div class="dish-header"><h3 class="dish-title">Signature Pad Thai</h3><span class="dish-price">฿280</span></div>
+              <p class="dish-desc">Stir-fried rice noodles with prawns, tofu and tamarind sauce.</p>
+              <span class="dish-category-tag">Thai Cuisine</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- 2 Thai -->
+        <div class="col-md-6 col-lg-4 menu-item" data-category="thai" data-aos="fade-up" data-aos-delay="80">
+          <article class="dish-card">
+            <div class="dish-image">
+              <span class="dish-badge popular">Popular</span>
+              <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80" alt="Tom Yum Goong soup" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div class="dish-header"><h3 class="dish-title">Tom Yum Goong</h3><span class="dish-price">฿260</span></div>
+              <p class="dish-desc">Spicy &amp; sour soup with prawns, lemongrass and galangal.</p>
+              <span class="dish-category-tag">Thai Cuisine</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- 3 Arabic -->
+        <div class="col-md-6 col-lg-4 menu-item" data-category="arabic" data-aos="fade-up" data-aos-delay="160">
+          <article class="dish-card">
+            <div class="dish-image">
+              <span class="dish-badge">Chef's Pick</span>
+              <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80" alt="Arabic Mixed Grill" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div class="dish-header"><h3 class="dish-title">Arabic Mixed Grill</h3><span class="dish-price">฿420</span></div>
+              <p class="dish-desc">Lamb &amp; chicken skewers with saffron rice and salad.</p>
+              <span class="dish-category-tag">Arabic Cuisine</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- 4 Islamic -->
+        <div class="col-md-6 col-lg-4 menu-item" data-category="islamic" data-aos="fade-up">
+          <article class="dish-card">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?auto=format&fit=crop&w=800&q=80" alt="Saffron Prawn Curry" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div class="dish-header"><h3 class="dish-title">Saffron Prawn Curry</h3><span class="dish-price">฿340</span></div>
+              <p class="dish-desc">Rich curry with tiger prawns, coconut milk and saffron.</p>
+              <span class="dish-category-tag">Islamic Cuisine</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- 5 Appetiser -->
+        <div class="col-md-6 col-lg-4 menu-item" data-category="appetiser" data-aos="fade-up" data-aos-delay="80">
+          <article class="dish-card">
+            <div class="dish-image">
+              <span class="dish-badge popular">Popular</span>
+              <img src="https://images.unsplash.com/photo-1562565652-a0d8f0c59eb4?auto=format&fit=crop&w=800&q=80" alt="Crispy Spring Rolls" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div class="dish-header"><h3 class="dish-title">Crispy Spring Rolls</h3><span class="dish-price">฿120</span></div>
+              <p class="dish-desc">Golden-fried rolls with vegetable filling and sweet chilli sauce.</p>
+              <span class="dish-category-tag">Appetiser</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- 6 Single dish -->
+        <div class="col-md-6 col-lg-4 menu-item" data-category="single" data-aos="fade-up" data-aos-delay="160">
+          <article class="dish-card">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80" alt="Grilled Beef Steak" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div class="dish-header"><h3 class="dish-title">Grilled Beef Steak</h3><span class="dish-price">฿580</span></div>
+              <p class="dish-desc">Premium beef fillet with herb butter and roasted vegetables.</p>
+              <span class="dish-category-tag">Single Dish</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- 7 Made to order -->
+        <div class="col-md-6 col-lg-4 menu-item" data-category="made-to-order" data-aos="fade-up">
+          <article class="dish-card">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80" alt="Stir-fried Basil Beef" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div class="dish-header"><h3 class="dish-title">Pad Kra Pao (Basil Stir-fry)</h3><span class="dish-price">฿220</span></div>
+              <p class="dish-desc">Your choice of meat stir-fried with holy basil and chilli.</p>
+              <span class="dish-category-tag">Made to Order</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- 8 Beverage -->
+        <div class="col-md-6 col-lg-4 menu-item" data-category="beverage" data-aos="fade-up" data-aos-delay="80">
+          <article class="dish-card">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80" alt="Artisan Latte" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div class="dish-header"><h3 class="dish-title">Artisan Latte</h3><span class="dish-price">฿95</span></div>
+              <p class="dish-desc">Single-origin espresso with steamed milk and latte art.</p>
+              <span class="dish-category-tag">Beverage</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- 9 Dessert -->
+        <div class="col-md-6 col-lg-4 menu-item" data-category="dessert" data-aos="fade-up" data-aos-delay="160">
+          <article class="dish-card">
+            <div class="dish-image">
+              <span class="dish-badge">New</span>
+              <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80" alt="Mango Sticky Rice" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div class="dish-header"><h3 class="dish-title">Mango Sticky Rice</h3><span class="dish-price">฿180</span></div>
+              <p class="dish-desc">Sweet glutinous rice with fresh mango and coconut cream.</p>
+              <span class="dish-category-tag">Dessert</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- 10 Thai -->
+        <div class="col-md-6 col-lg-4 menu-item" data-category="thai" data-aos="fade-up">
+          <article class="dish-card">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=80" alt="Green Curry Chicken" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div class="dish-header"><h3 class="dish-title">Green Curry Chicken</h3><span class="dish-price">฿240</span></div>
+              <p class="dish-desc">Fragrant coconut green curry with chicken and Thai basil.</p>
+              <span class="dish-category-tag">Thai Cuisine</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- 11 Arabic -->
+        <div class="col-md-6 col-lg-4 menu-item" data-category="arabic" data-aos="fade-up" data-aos-delay="80">
+          <article class="dish-card">
+            <div class="dish-image">
+              <span class="dish-badge">Chef's Pick</span>
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" alt="Lamb Mandi Rice" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div class="dish-header"><h3 class="dish-title">Lamb Mandi Rice</h3><span class="dish-price">฿380</span></div>
+              <p class="dish-desc">Slow-roasted lamb served over spiced basmati rice.</p>
+              <span class="dish-category-tag">Arabic Cuisine</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- 12 Dessert -->
+        <div class="col-md-6 col-lg-4 menu-item" data-category="dessert" data-aos="fade-up" data-aos-delay="160">
+          <article class="dish-card">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80" alt="Baklava Platter" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div class="dish-header"><h3 class="dish-title">Baklava Platter</h3><span class="dish-price">฿160</span></div>
+              <p class="dish-desc">Layers of filo pastry with pistachio and honey syrup.</p>
+              <span class="dish-category-tag">Dessert</span>
+            </div>
+          </article>
+        </div>
+
+      </div>
+
+      <p class="text-center text-muted mt-5 mb-0" data-aos="fade-up">
+        <i class="bi bi-info-circle me-1"></i> All prices are in Thai Baht (฿) and subject to 10% service charge.
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="footer-brand"><span class="brand-logo"><i class="bi bi-egg-fried"></i></span> Saffron &amp; Sage</div>
+          <p>A modern premium restaurant celebrating the rich flavours of Thai, Arabic and Islamic cuisine.</p>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://line.me" target="_blank" rel="noopener" aria-label="LINE"><i class="bi bi-chat-dots"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right"></i> About Us</a></li>
+            <li><a href="menu.html"><i class="bi bi-chevron-right"></i> Menu</a></li>
+            <li><a href="gallery.html"><i class="bi bi-chevron-right"></i> Gallery</a></li>
+            <li><a href="promotion.html"><i class="bi bi-chevron-right"></i> Promotion</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h5>Contact Info</h5>
+          <ul class="footer-contact list-unstyled">
+            <li><i class="bi bi-geo-alt"></i><span>123 Sukhumvit Road, Khlong Toei, Bangkok 10110</span></li>
+            <li><i class="bi bi-telephone"></i><span><a href="tel:+6621234567">+66 2 123 4567</a></span></li>
+            <li><i class="bi bi-envelope"></i><span><a href="mailto:hello@saffronandsage.com">hello@saffronandsage.com</a></span></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h5>Opening Hours</h5>
+          <ul class="footer-links">
+            <li><i class="bi bi-clock me-2"></i> Mon–Fri: 10:00 – 22:00</li>
+            <li><i class="bi bi-clock me-2"></i> Sat: 09:00 – 23:00</li>
+            <li><i class="bi bi-clock me-2"></i> Sun: 09:00 – 22:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2025 Saffron &amp; Sage. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
